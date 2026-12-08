@@ -1,6 +1,6 @@
 ## Stephen Nyaranga
 
-Climate scientist and geophysicist. I am doing a PhD in Climate Science as a CLARITY-Africa Fellow. CLARITY-Africa is coordinated by Imperial College London, and my fellowship is awarded through the African Institute for Mathematical Sciences, Research and Innovation Centre (AIMS-RIC) in Kigali. I am also registered at Jomo Kenyatta University of Agriculture and Technology (JKUAT) for a PhD in GIS and Remote Sensing.
+Climate scientist and geophysicist. I am doing a PhD in Climate Science as a CLARITY-Africa Fellow. CLARITY-Africa is coordinated by Imperial College London, and my fellowship is awarded through the African Institute for Mathematical Sciences, Research and Innovation Centre (AIMS-RIC) in Kigali. I am co-supervised at Imperial, and I am registered at Jomo Kenyatta University of Agriculture and Technology (JKUAT) for a PhD in GIS and Remote Sensing.
 
 My research combines satellite radar (Sentinel-1 SAR), InSAR and deep learning to map flood extent, estimate flood depth and support urban resilience in Rwanda, with a focus on Kigali and Musanze. More broadly, I am interested in putting satellite technology to work in disaster risk reduction and early warning, agriculture, energy and water resources.
 
@@ -23,4 +23,4 @@ Python, Jupyter, Sentinel-1 SAR, InSAR (GMTSAR), GMT, GNSS, deep learning, Linux
 
 ### Elsewhere
 
-[Website](https://stephen-nyaranga.github.io) · [LinkedIn](https://www.linkedin.com/in/stephennyaranga/) · [ORCID](https://orcid.org/0009-0001-2577-6994) · [ResearchGate](https://www.researchgate.net/profile/Stephen-Nyaranga)
+[Website](https://stephen-nyaranga.github.io) · [GeoFrontier Analytics](https://stephen-nyaranga.github.io/geofrontier-analytics/) · [LinkedIn](https://www.linkedin.com/in/stephennyaranga/) · [ORCID](https://orcid.org/0009-0001-2577-6994) · [ResearchGate](https://www.researchgate.net/profile/Stephen-Nyaranga)
